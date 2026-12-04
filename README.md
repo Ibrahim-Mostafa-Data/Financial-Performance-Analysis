@@ -51,11 +51,11 @@ I worked on this dataset end-to-end: data exploration and Python cleaning (`Fina
 - Executive summary with slicers (`Year`, `Sector`, `Company`, `Class`), KPI cards (`Total Revenue`, `Net Income`, `EBITDA`, `Net Profit Margin`, `Return on Assets`, `Total Assets`), **Revenue Trend Over Time**, **Top Companies by Revenue**, **Top Companies by Net Income**, **Revenue Contribution by Sector**, and **Revenue vs Net Income**.
 
 #### 📊 Profitability
-![Profitability](Profitability.png?v=2)
+![Profitability](Profitability.png?v=3)
 - Earnings quality and return efficiency: KPIs (`Gross Profit`, `Operating Income`, `EBITDA`, `Gross Margin`, `Return on Equity`, `Net Profit Margin`), **Gross Profit vs Operating Income**, **Top Companies by ROE**, **Top Net Income Companies**, **Revenue vs Net Income**, and **Operating Profit Margin by Sector & Year**.
 
 #### 💧 Liquidity
-![Liquidity](Liquidity.png?v=2)
+![Liquidity](Liquidity.png?v=3)
 - Short-term solvency and working capital health: KPIs (`Current Ratio`, `Quick Ratio`, `Cash Ratio`, `Working Capital`, `Companies Below 1.0x`, `Cash Conversion Cycle`), **Top Companies by Current Ratio**, **Current Ratio Trend**, **Operating Cash Flow Coverage Ratio**, **Current Assets vs Current Liabilities**, and **Working Capital by Sector**.
 
 #### ⚖️ Debt & Equity
@@ -63,7 +63,7 @@ I worked on this dataset end-to-end: data exploration and Python cleaning (`Fina
 - Leverage, capital structure, and solvency: KPIs (`Total Assets`, `Total Liabilities`, `Total Debt`, `Total Equity`, `Interest Expense`, `Debt-to-Equity`), **Debt-to-Equity Trend**, **Debt vs Shareholders' Equity**, **Top Companies by Total Debt**, **Capital Structure by Sector**, and **Interest Coverage by Company**.
 
 #### 💵 Cash Flow
-![Cash Flow](Cash%20Flow.png?v=2)
+![Cash Flow](Cash%20Flow.png?v=3)
 - Cash generation, capital allocation, and cash conversion: KPIs (`Operating Cash Flow`, `Free Cash Flow`, `Capital Expenditure`, `FCF Margin`, `Revenue Growth`, `Net Income Growth`), **Operating Cash Flow Trend**, **Operating Cash Flow by Company**, **Top Companies by Free Cash Flow**, **Revenue vs Operating Cash Flow Margin**, and **Cash Flow Components**.
 
 ---
