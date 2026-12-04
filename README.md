@@ -43,27 +43,27 @@ I worked on this dataset end-to-end: data exploration and Python cleaning (`Fina
 ### 3️⃣ Home Page & Report Pages
 
 #### 🏠 Home Page
-![Home](Home.png)
+![Home](Home.png?v=2)
 - Executive landing view (**Financial Analytics — Corporate Performance & 3-Statement Intelligence**) with dataset coverage, report navigation, a **Live Financial Snapshot** (`Net Profit Margin`, `Return on Equity`, `Return on Assets`, `Debt-to-Equity`, balance sheet structure bar, revenue momentum), and a bottom KPI strip (`Total Revenue`, `Net Income`, `EBITDA`, `Total Assets`, `Total Equity`, `Total Debt`).
 
 #### 📈 Overview
-![Overview](Overview.png)
+![Overview](Overview.png?v=2)
 - Executive summary with slicers (`Year`, `Sector`, `Company`, `Class`), KPI cards (`Total Revenue`, `Net Income`, `EBITDA`, `Net Profit Margin`, `Return on Assets`, `Total Assets`), **Revenue Trend Over Time**, **Top Companies by Revenue**, **Top Companies by Net Income**, **Revenue Contribution by Sector**, and **Revenue vs Net Income**.
 
 #### 📊 Profitability
-![Profitability](Profitability.png)
+![Profitability](Profitability.png?v=2)
 - Earnings quality and return efficiency: KPIs (`Gross Profit`, `Operating Income`, `EBITDA`, `Gross Margin`, `Return on Equity`, `Net Profit Margin`), **Gross Profit vs Operating Income**, **Top Companies by ROE**, **Top Net Income Companies**, **Revenue vs Net Income**, and **Operating Profit Margin by Sector & Year**.
 
 #### 💧 Liquidity
-![Liquidity](Liquidity.png)
+![Liquidity](Liquidity.png?v=2)
 - Short-term solvency and working capital health: KPIs (`Current Ratio`, `Quick Ratio`, `Cash Ratio`, `Working Capital`, `Companies Below 1.0x`, `Cash Conversion Cycle`), **Top Companies by Current Ratio**, **Current Ratio Trend**, **Operating Cash Flow Coverage Ratio**, **Current Assets vs Current Liabilities**, and **Working Capital by Sector**.
 
 #### ⚖️ Debt & Equity
-![Debt & Equity](Debt%20%26%20Equity.png)
+![Debt & Equity](Debt%20%26%20Equity.png?v=2)
 - Leverage, capital structure, and solvency: KPIs (`Total Assets`, `Total Liabilities`, `Total Debt`, `Total Equity`, `Interest Expense`, `Debt-to-Equity`), **Debt-to-Equity Trend**, **Debt vs Shareholders' Equity**, **Top Companies by Total Debt**, **Capital Structure by Sector**, and **Interest Coverage by Company**.
 
 #### 💵 Cash Flow
-![Cash Flow](Cash%20Flow.png)
+![Cash Flow](Cash%20Flow.png?v=2)
 - Cash generation, capital allocation, and cash conversion: KPIs (`Operating Cash Flow`, `Free Cash Flow`, `Capital Expenditure`, `FCF Margin`, `Revenue Growth`, `Net Income Growth`), **Operating Cash Flow Trend**, **Operating Cash Flow by Company**, **Top Companies by Free Cash Flow**, **Revenue vs Operating Cash Flow Margin**, and **Cash Flow Components**.
 
 ---
